@@ -1,0 +1,26 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #FAF2EC;
+  color: #08383f;
+}
+
+.len-header {
+  background-image: url(pictures/bg_1.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 730px;
+}
+
+.len-main container{
+    align-items: center;
+}
+
+.end{
+    background-image: url(pictures/bg_2.png);
+    height: 750px;
+}

@@ -1,0 +1,128 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+@font-face {
+            font-family: TT-Commons-Pro-Normal; 
+            src: url(fonts/TT-Commons-Pro-Educational-Normal.woff); 
+        }
+
+@font-face {
+            font-family: TT-Commons-Pro-DemiBold; 
+            src: url(fonts/TT-Commons-Pro\ Educational-DemiBold.woff); 
+            }
+
+@font-face {
+            font-family: Tovar; 
+            src: url(fonts/Tovar.woff); 
+            }
+
+
+:root {
+  --primary-font: "TT-Commons-Pro-Normal";
+  --secondary-font: "TT-Commons-Pro-DemiBold";
+  --header-font: 'Tovar';
+  --color-bg: #FFF7F1;
+  --primary-color: #003F4C;
+  --secondary-color: #007188;
+  --accent-color: #FF5B32;
+  
+}
+
+body {
+        font-family: var(--primary-font);  
+        color: var(--primary-color);
+        background-color: var(--color-bg);
+        font-size: 20px;
+        background-image: url(images/bg1.png);
+        background-repeat: no-repeat;
+        background-size: 100%;
+    }
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        height: 85px;
+        
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            height: 85px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--primary-color);
+            font-size: 20px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+    }
+
+.hero{
+    display: flex;
+    justify-self: center;
+    .hero-content{
+        margin-top: 255px;
+        margin-bottom: 373px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        h1{
+            font-family: var(--header-font);
+            color: var(--accent-color);
+            font-size: 128px;
+        }
+
+        p{
+            font-family: var(--header-font);
+            color: var(--secondary-color);
+            font-size: 48px;
+        }
+    }
+}
+
+.header-1{
+    font-family: var(--header-font);
+    color: var(--secondary-color);
+    font-size: 96px;
+}
+
+h2{
+        font-family: var(--header-font);
+    color: var(--secondary-color);
+    font-size: 48px;
+}
+.about{
+    p{
+        width: 700px;
+    }
+
+    .mission{
+        
+    }
+}
+
+    

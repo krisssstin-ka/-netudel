@@ -1,0 +1,80 @@
+@font-face {
+    font-family: TT-Commons-Pro-Normal; 
+    src: url(fonts/TT-Commons-Pro-Educational-Normal.woff); 
+}
+
+@font-face {
+    font-family: TT-Commons-Pro-DemiBold; 
+    src: url(fonts/TT-Commons-Pro\ Educational-DemiBold.woff); 
+}
+
+@font-face {
+    font-family: Tovar; 
+    src: url(fonts/Tovar.woff); 
+}
+
+:root{
+    --color-bg: #FFF7F1;
+    --primary-color: #fff;
+    --secondary-color: #363636;
+    --accent-color: #FF5B32;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #FAF2EC;
+  color: #08383f;
+}
+
+.len-header {
+  background-image: url(pictures/bg_1.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 730px;
+}
+
+footer {
+            background: var(--accent-color);
+            color: var(--color-bg);
+            padding: 50px;
+            margin-top: 80px;
+            
+            .footer{
+                display: flex;
+                justify-content: space-between;
+            }
+
+            .footer-icons{
+                margin-top: 17px;
+                display: flex;
+                gap: 21px;
+            }
+
+            .menu{
+                display: flex;
+                gap: 55px;
+
+                div{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 17px;
+                }
+
+                a{
+                    color: var(--color-bg);
+                    text-decoration: none;
+                }
+            }
+
+            .footer-center{
+                display: flex;
+                flex-direction: column;
+                gap: 17px;
+            }
+
+        }
